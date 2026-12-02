@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_layar">12dp</dimen>
+    <dimen name="jarak_elemen">8dp</dimen>
+    <dimen name="ukuran_foto_profil">56dp</dimen>
+    <dimen name="ukuran_kanvas_potato">220dp</dimen>
+    <dimen name="teks_nama">16sp</dimen>
+    <dimen name="teks_nim">14sp</dimen>
+    <dimen name="teks_checkbox">13sp</dimen>
+    <dimen name="jarak_kecil">4dp</dimen>
+    <dimen name="teks_tombol">12sp</dimen>
+</resources>

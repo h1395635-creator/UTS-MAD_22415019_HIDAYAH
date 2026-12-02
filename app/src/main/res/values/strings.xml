@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MrPotato</string>
+    <string name="nama_mahasiswa">HIDAYAH</string>
+    <string name="nim_mahasiswa">22415019</string>
+
+    <string name="label_hat">Topi</string>
+    <string name="label_eyebrows">Alis</string>
+    <string name="label_eyes">Mata</string>
+    <string name="label_glasses">Kacamata</string>
+    <string name="label_nose">Hidung</string>
+    <string name="label_mouth">Mulut</string>
+    <string name="label_mustache">Kumis</string>
+    <string name="label_ears">Telinga</string>
+    <string name="label_arms">Tangan</string>
+    <string name="label_shoes">Sepatu</string>
+
+    <string name="status_tampil">ditampilkan</string>
+    <string name="status_sembunyi">disembunyikan</string>
+    <string name="format_toast">%1$s %2$s</string>
+    <string name="btn_tampilkan_semua">Tampilkan Semua</string>
+    <string name="btn_sembunyikan_semua">Sembunyikan Semua</string>
+    <string name="desc_foto_profil">Foto Profil Mahasiswa</string>
+    <string name="desc_bagian_potato">Bagian Tubuh MrPotato</string>
+</resources>
